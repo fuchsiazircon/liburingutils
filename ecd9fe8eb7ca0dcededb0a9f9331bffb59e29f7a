@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "eca2c4c3_e90fd06e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 5220
+      },
+      "writtenOn": "2025-10-15T09:21:16Z",
+      "side": 1,
+      "message": "Each individual file are already of the correct license. Moreover, this change will be upstreamed the at the next android release. This is done in advance here so that it is compatible with our licensing checking tools",
+      "revId": "ecd9fe8eb7ca0dcededb0a9f9331bffb59e29f7a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
